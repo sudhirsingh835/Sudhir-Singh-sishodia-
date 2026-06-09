@@ -1,0 +1,6 @@
+{
+  "name": "Class 12 Biology",
+  "description": "Interactive learning app for Class 12 Biology students with diagrams, handwritten notes, and quizzes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
